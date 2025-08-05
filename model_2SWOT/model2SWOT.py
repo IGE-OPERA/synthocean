@@ -249,7 +249,7 @@ def save_netcdf(result, output_file):
     """
     Save the resulting dataset to a NetCDF file.
     """
-    result.to_netcdf(output_file)
+    result.to_netcdf(output_file,engine='scipy')
 
 
 ALLOWED_INTERPOLATORS = ['scipy_interpolator', 'pyinterp_interpolator']

@@ -33,14 +33,14 @@ Users should make sure to provide the correct variable names if their dataset us
 To use the tool, the user can clone the repository. Once the repository is cloned, the user can run the code in the `model2SWOT/model2SWOT.py` file, by executing the command line from a terminal using the following command (after navigating to the directory containing model2SWOT.py) :
 
 ```bash
-./model2SWOT.py -m path_to_your_model_file -k path_to_your_model_mask_file -s path_to_swot_data_file -o path_to_output_file -i interpolator --model-lat-var latitude_var_name --model-lon-var longitude_var_name --model-time-var time_name --model_ssh_var the_model_ssh_variable_name --model_timestep_index time_index
+./model2SWOT.py -m path_to_your_model_file -k path_to_your_model_mask_file -s path_to_swot_data_file -o path_to_output_file -i interpolator --model_lat_var latitude_var_name --model_lon_var longitude_var_name --model_time_var time_name --model_ssh_var the_model_ssh_variable_name --model_timestep_index time_index
 ```
 Where:
 -m is the path to your model file containing the SSH data.
 -k is the path to your model mask file.
--s is the path to the directory containing the SWOT data files.
--o is the path to the output directory where results will be saved.
--i specifies the interpolation method (choose between scipy_interpolation or pyinterp_interpolation).
+-s is the path to the first SWOT data file of your period ??
+-o is the path to the output file in which results will be saved.
+-i specifies the interpolation method (choose between scipy_interpolator or pyinterp_interpolator).
 
 
 ## ⚡ Notes
