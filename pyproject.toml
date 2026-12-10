@@ -9,6 +9,7 @@ keywords = ["ocean models", "Swot swath", "Interpolation"]
 authors = [
   { name = "Amine Ouhechou", email = "amine.ouhechou@univ-grenoble-alpes.fr" },
   { name = "Micael Habib Aguedjou", email = "HabibMicael.Aguedjou@cnes.fr" },
+  { name = "Marcella Contreras" },
   { name = "Julien Le Sommer", email = "julien.lesommer@univ-grenoble-alpes.fr" }
 ]
 classifiers = [
@@ -18,7 +19,7 @@ classifiers = [
 ]
 
 [project.urls]
-Repository = "https://github.com/Amine-ouhechou/synthocean"
+Repository = "https://github.com/IGE-OPERA/synthocean"
 
 
 

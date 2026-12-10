@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use synthocean in your work, please cite it using the metadata below."
+title: "Synthocean: interpolation of ocean model SSH onto SWOT swath grids"
+type: software
+authors:
+  - family-names: Ouhechou
+    given-names: Amine
+    orcid: "https://orcid.org/0000-0002-2454-0832"
+    affiliation: Institut des Géosciences de l'Environnement
+  - family-names: Aguedjou
+    given-names: Micael Habib
+    orcid: "https://orcid.org/0000-0002-9068-4025"
+    affiliation: Centre National d'Etudes Spatiales
+  - family-names: Contreras
+    given-names: Marcella
+    orcid: "https://orcid.org/0000-0002-5736-0889"
+    affiliation: Laboratoire d'Études en Géophysique et Océanographie Spatiales
+  - family-names: Le Sommer
+    given-names: Julien
+    orcid: "https://orcid.org/0000-0002-6882-2938"
+    affiliation: Institut des Géosciences de l'Environnement
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25061581
+    description: "Version 0.1.0 archived on Zenodo"
+repository-code: "https://github.com/IGE-OPERA/synthocean"
+version: 0.1.0
+date-released: "2026-12-10"
+license: Apache-2.0
+license-url: "https://www.apache.org/licenses/LICENSE-2.0"
+keywords:
+  - SWOT
+  - SSH
+  - altimetry
+  - ocean modelling
+  - interpolation
