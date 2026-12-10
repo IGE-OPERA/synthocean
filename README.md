@@ -59,4 +59,4 @@ The tool will soon be available for installation via pip.
 > 
 ## 🐛 Issues and Contributions
 
-If you encounter any issues or would like to contribute, please feel free to [open an issue here](https://github.com/Amine-ouhechou/synthocean/issues).
+If you encounter any issues or would like to contribute, please feel free to [open an issue here](https://github.com/IGE-OPERA/synthocean/issues).
